@@ -8,7 +8,7 @@ Create login form with user selection:
         <div class="col-xs-6">
             {% if 'dev'==app.environment %}
                 <select class="form-control form-control-solid placeholder-no-fix form-group" name="_username">
-                    {% for name in "PMCoreUserBundle:User"|fos_user_get_usernames %}
+                    {% for name in "----->e.g. PMCoreUserBundle:User<-----"|fos_user_get_usernames %}
                         <option>{{ name }}</option>
                     {% endfor %}
                 </select>

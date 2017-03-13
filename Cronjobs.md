@@ -29,3 +29,9 @@
         }
         /* Your code */
     }
+
+## Debugging
+
+You can call your Listener without any other:
+
+    php bin/console pm:tool:cron --target=YourCronjobListener

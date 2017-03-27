@@ -17,6 +17,7 @@ Fills given field with a unique random hash.
      */
     private $field;
 
+
 ### Encrypted
 
 Encrypt fields by AES256.
@@ -40,3 +41,24 @@ Encrypt fields by AES256.
      * @\PM\Bundle\ToolBundle\Framework\Annotations\Encrypted()
      */
     private $username;
+
+    /**
+     * @var bool
+     */
+    private $encrypted;
+
+    /**
+     * @inheritDoc
+     */
+    public function isEncrypted()
+    {
+        return $this->encrypted;
+    }
+
+    /**
+     * @inheritDoc
+     */
+    public function setEncrypted($encrypted)
+    {
+        $this->encrypted = $encrypted;
+    }

@@ -20,7 +20,7 @@ Fills given field with a unique random hash.
 
 ### Encrypted
 
-Encrypt fields by AES256.
+Encrypt fields by AES256. **Warning:** Doctrine Relations are a known issue!
 
 **config.yml**
 

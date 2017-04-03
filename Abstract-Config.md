@@ -13,7 +13,7 @@
      */
     class Config extends CoreConfig
     {
-    
+         const TYPE_MAIL = 'config.mail';
     }
 
 ## Doctrine
@@ -21,4 +21,7 @@
     php bin/console doctr:migr:diff
     php bin/console doctr:migr:migr
 
+## Usage
+
+Call `AppBundle\Entity\Config::getKeysAvailable()` to get all keys identified by constants. You should use translations to implement your key into templates.
 

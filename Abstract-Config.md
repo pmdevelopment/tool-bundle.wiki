@@ -15,3 +15,10 @@
     {
     
     }
+
+## Doctrine
+
+    php bin/console doctr:migr:diff
+    php bin/console doctr:migr:migr
+
+

@@ -17,19 +17,44 @@
 
 **YourCronjobListener.php**
 
+    namespace AppBundle\EventListener;
+    
+    use PM\Bundle\ToolBundle\Framework\Events\CronEvent;
+    use PM\Bundle\ToolBundle\Framework\Interfaces\CronEventListenerInterface;
+    
+    
     /**
-     * Every Minute
+     * Class YourCronjobListener
      *
-     * @param CronEvent $event
-     *
-     * @return null
+     * @package AppBundle\EventListener
      */
-    public function onEveryMinuteRepeated(CronEvent $event)
+    class YourCronjobListener implements CronEventListenerInterface
     {
-        if (false === $event->isExecuting($this, CronEvent::REPEATED_EVERY_MINUTE)) {
-            return null;
+        /**
+         * Every Minute
+         *
+         * @param CronEvent $event
+         *
+         * @return null
+         */
+        public function onEveryMinuteRepeated(CronEvent $event)
+        {
+            if (false === $event->isExecuting($this, self::getRepeatedType())) {
+                return null;
+            }
+    
+            /* Your code */
         }
-        /* Your code */
+    
+        /**
+         * Get Repeated Type
+         *
+         * @return string
+         */
+        public static function getRepeatedType()
+        {
+            return CronEvent::REPEATED_EVERY_MINUTE;
+        }
     }
 
 ## Debugging

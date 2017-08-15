@@ -28,6 +28,7 @@ Some options are given by attributes
 |--------------------|:---------:|------------------------------------------------------|
 | data-submit        | undefined | Use "form" to submit dialog to page instead of ajax. |
 | data-button-submit | undefined | Override "Save" button text for form dialogs.        |
+| data-hidden        | hidden    | Class to be removed from link when initialized       |
 
 And there are some usefull classes
 

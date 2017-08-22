@@ -103,7 +103,7 @@ Your custom script could look like this:
     foreach ($statistics as $day => $statistic) {
         $data = new Data($statistic);
         
-        $dataSet->add($data);
+        $dataSet->addData($data);
     }
 
     $dataObject = new DataObject(

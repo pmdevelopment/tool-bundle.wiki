@@ -36,3 +36,21 @@ And there are some usefull classes
 |----------|-------------------------------------------------------------------------|
 | hidden   | Link is hidden until the onClick event is added.                        |
 | disabled | If your link uses "btn" classes you can use disabled instead of hidden. |
+
+## pmMarkdown
+
+### Setup
+
+Include pmUtil and enable pmMarkdown
+
+    <script type="text/javascript" src="{{ asset('bundles/pmtool/module/pm-util/pm-util.js') }}"></script>
+    <script type="text/javascript">
+        pmUtil.config.module.simpleMde.enabled = true;
+        {% if app.debug %}
+        pmUtil.config.debugging = true;
+        {% endif %}
+    </script>
+
+Now you can define textareas as markdown editor:
+
+    <textarea class="pm-markdown"></textarea>

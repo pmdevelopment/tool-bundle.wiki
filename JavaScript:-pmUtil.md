@@ -38,6 +38,43 @@ And there are some usefull classes
 | hidden   | Link is hidden until the onClick event is added.                        |
 | disabled | If your link uses "btn" classes you can use disabled instead of hidden. |
 
+Override `pmUtil` callback to access more settings
+
+    {
+        version: 170825,
+        callback: {
+            load: function (element) {
+                /* Executed on form loaded */
+                pmUtil.debug('{pmBootbox} settings.callback.load() default');
+
+                var recursive = $(element).data('recursive') || settings.recursive;
+                if (null !== recursive) {
+                    $('.pm-bootbox-form-dialog').find(recursive).pmBootbox(settings);
+                }
+            },
+            success: function () {
+                /* Executed on submit success */
+                pmUtil.debug('{pmBootbox} settings.callback.success() default');
+
+                window.location.reload(true);
+            },
+            init: function () {
+                /* Executed on init */
+                pmUtil.debug('{pmBootbox} settings.callback.init() default');
+            }
+        },
+        text: {
+            save: 'Speichern',
+            cancel: 'Abbrechen',
+            close: 'Schließen'
+        },
+        use_form_action: true,
+        use_pm_markdown: false,
+        disable_buttons: false,
+        recursive: null
+    };
+
+
 ## pmMarkdown
 
 ### Setup

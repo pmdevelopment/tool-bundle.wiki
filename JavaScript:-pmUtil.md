@@ -24,11 +24,12 @@ If the loaded dialog contains a **<form>** the buttons will be "Save" and "Cance
 
 Some options are given by attributes
 
-| Attribute          |  Default  | Available                                            |
-|--------------------|:---------:|------------------------------------------------------|
-| data-submit        | undefined | Use "form" to submit dialog to page instead of ajax. |
-| data-button-submit | undefined | Override "Save" button text for form dialogs.        |
-| data-hidden        | hidden    | Class to be removed from link when initialized       |
+| Attribute          |  Default  | Available                                                          |
+|--------------------|:---------:|--------------------------------------------------------------------|
+| data-submit        | undefined | Use "form" to submit dialog to page instead of ajax.               |
+| data-button-submit | undefined | Override "Save" button text for form dialogs.                      |
+| data-hidden        | hidden    | Class to be removed from link when initialized                     |
+| data-recursive     | null      | Use e.g. ".pm-bootbox" to enable pmBootbox links in loaded content |
 
 And there are some usefull classes
 

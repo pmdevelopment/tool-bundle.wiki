@@ -15,6 +15,8 @@
         tags:
             - { name: kernel.event_listener, event: pm__tool.framework_events.cron_event, method: onEveryMinuteRepeated, priority: 1 }
 
+            # Available for Symfony3: - { name: kernel.event_listener, event: console.command, method: onConfiguration, priority: 1 }
+
 **YourCronjobListener.php**
 
     namespace AppBundle\EventListener;
@@ -44,6 +46,18 @@
             }
     
             /* Your code */
+        }
+
+        /**
+         * On Configuration (Available since Symfony 3)
+         *
+         * @param ConsoleCommandEvent $event
+         */
+        public function onConfiguration(ConsoleCommandEvent $event)
+        {
+            if ($event->getCommand() instanceof CronCommand) {
+                $event->getCommand()->addOption('some-option', null, InputOption::VALUE_OPTIONAL, 'Some extra option for cronjobs', []);
+            }
         }
     
         /**

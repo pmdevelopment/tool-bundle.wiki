@@ -14,7 +14,6 @@
         class: AcmeBundle\Listener\YourCronjobListener
         tags:
             - { name: kernel.event_listener, event: pm__tool.framework_events.cron_event, method: onEveryMinuteRepeated, priority: 1 }
-
             # Available for Symfony3: - { name: kernel.event_listener, event: console.command, method: onConfiguration, priority: 1 }
 
 **YourCronjobListener.php**

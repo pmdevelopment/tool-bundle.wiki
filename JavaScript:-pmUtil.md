@@ -37,6 +37,7 @@ And there are some usefull classes
 |----------|-------------------------------------------------------------------------|
 | hidden   | Link is hidden until the onClick event is added.                        |
 | disabled | If your link uses "btn" classes you can use disabled instead of hidden. |
+| large    | Opening dialog will be bigger than usual.                                       |
 
 Override `pmUtil` callback to access more settings
 

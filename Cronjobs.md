@@ -1,13 +1,14 @@
 ## Crontab integration
 
-    0    6  *   *   *      php /var/www/bin/console pm:tool:cron -r daily_morning    --env=prod > /dev/null 2>&1
-    0    3  *   *   *      php /var/www/bin/console pm:tool:cron -r daily_night      --env=prod > /dev/null 2>&1
-    *    *  *   *   *      php /var/www/bin/console pm:tool:cron -r one_minute       --env=prod > /dev/null 2>&1
-    */2  *  *   *   *      php /var/www/bin/console pm:tool:cron -r two_minutes      --env=prod > /dev/null 2>&1
-    */5  *  *   *   *      php /var/www/bin/console pm:tool:cron -r five_minutes     --env=prod > /dev/null 2>&1
-    */10 *  *   *   *      php /var/www/bin/console pm:tool:cron -r ten_minutes      --env=prod > /dev/null 2>&1
-    */20 *  *   *   *      php /var/www/bin/console pm:tool:cron -r twenty_minutes   --env=prod > /dev/null 2>&1
-    0    *  *   *   *      php /var/www/bin/console pm:tool:cron -r one_hour         --env=prod > /dev/null 2>&1
+    *    *  *   *   *      php /var/www/bin/console pm:tool:cron -r one_minute         --env=prod > /dev/null 2>&1
+    */2  *  *   *   *      php /var/www/bin/console pm:tool:cron -r two_minutes        --env=prod > /dev/null 2>&1
+    */5  *  *   *   *      php /var/www/bin/console pm:tool:cron -r five_minutes       --env=prod > /dev/null 2>&1
+    */10 *  *   *   *      php /var/www/bin/console pm:tool:cron -r ten_minutes        --env=prod > /dev/null 2>&1
+    */20 *  *   *   *      php /var/www/bin/console pm:tool:cron -r twenty_minutes     --env=prod > /dev/null 2>&1
+    0    *  *   *   *      php /var/www/bin/console pm:tool:cron -r one_hour           --env=prod > /dev/null 2>&1
+    0    6  *   *   *      php /var/www/bin/console pm:tool:cron -r daily_morning      --env=prod > /dev/null 2>&1
+    0    3  *   *   *      php /var/www/bin/console pm:tool:cron -r daily_night        --env=prod > /dev/null 2>&1
+    59   3  *   *   *      php /var/www/bin/console pm:tool:cron -r first_day_of_month --env=prod > /dev/null 2>&1
 
 ## Cronjob Listener
 

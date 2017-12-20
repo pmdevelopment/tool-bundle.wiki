@@ -7,3 +7,5 @@ Welcome to the tool-bundle wiki!
         twig:
             parse_down:
                 breaks_enabled: false   # No html line break for new line
+            fontawesome:
+                version: 4              # Set to 5 to use "far" prefix
